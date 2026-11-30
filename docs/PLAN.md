@@ -17,7 +17,7 @@
 | 超級用戶 | Function 環境變數（admin email/uid 清單） | 不再借 LF 的 `isSuper()` 規則，也不寫死在前端 |
 
 ## 清單（依順序）
-- [x] 1. Henry：建好 repo `DX04L/PinkyJump`（2026-11-30，目前是 public，建議改 private 到公開前）
+- [x] 1. Henry：建好 repo `DX04L/PinkyJump`（2026-11-30，維持 public，Henry 的規定）
 - [x] 2. Claude：（第一版已推上 main；暫時仍連 LF Firebase，等第 3 步換掉）搬程式（不帶歷史）、拿掉寫死的 email、併入 #24（D1 排行榜）與 #26（少寫入 + expireAt）
 - [ ] 3. Henry：建 Firebase 專案 `pinky-jump`（開 Auth：Google+匿名；Firestore；`pinky_jump_rooms` 與 `rtc` 開 TTL `expireAt`），把 web config 給 Claude
 - [ ] 4. Henry：建 Cloudflare Pages 專案 `pinky-jump` 連新 repo，綁 D1 `PINKY_DB`，設 admin 環境變數
@@ -25,7 +25,7 @@
 - [ ] 6. 一起測：電腦+手機配對、登記分數、排行榜
 - [ ] 7. LF 清理：`games/pinky-jump/` 改成導向新網址、App 格子連結改新站、刪 LF rules 裡 `pinky_jump_*` 段、刪 LF 的 pinky 集合、LF Pages 拿掉 `PINKY_DB`。`functions/api/pinky.js` 是聊天室小幫手，與遊戲無關，**保留**
 - [ ] 8. 關閉 LF PR #24、#26（程式已搬到新 repo）
-- [ ] 9. 公開前：自有網域、隱私權政策/使用條款、刪除帳號功能、防刷節流、repo 轉 public（確認無個資）
+- [ ] 9. 公開前：自有網域、隱私權政策/使用條款、刪除帳號功能、防刷節流
 
 ## 注意
 - 資料現在很少，越早搬越省事。
