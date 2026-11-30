@@ -28,5 +28,6 @@
 - [ ] 9. 公開前：自有網域、隱私權政策/使用條款、刪除帳號功能、防刷節流
 
 ## 注意
+- repo 一律 public：任何提交都不能有 email、密鑰、token（Firebase web config 可以放）。
 - 資料現在很少，越早搬越省事。
 - 搬完前別再在 LF 改 Pinky Jump，改動都進新 repo。
